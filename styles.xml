@@ -1,0 +1,11 @@
+<resources>
+    <style name="Theme.Khidmati" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#14243A</item>
+        <item name="colorPrimaryVariant">#0D1726</item>
+        <item name="colorSecondary">#F2A900</item>
+        <item name="android:fontFamily">sans</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:statusBarColor">#0D1726</item>
+        <item name="android:navigationBarColor">#0D1726</item>
+    </style>
+</resources>
